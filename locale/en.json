@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session file history",
+    "description": "Adds a File History section to the session panel that reads the full session log and lists every image, uploaded file, and @-referenced file in the conversation, with image previews, file downloads, and right-sidebar file previews.",
+    "detail": "docs/DETAIL.md"
+  }
+}

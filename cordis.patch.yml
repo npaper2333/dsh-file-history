@@ -1,0 +1,3 @@
+- insert:
+    - id: file-history
+      name: '@local/dsh-file-history'
